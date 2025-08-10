@@ -1,1 +1,5 @@
+<<<<<<< HEAD
 <message>Main branch says Hello differently!</message>
+=======
+<message>Updated message from GitWork branch</message>
+>>>>>>> GitWork
